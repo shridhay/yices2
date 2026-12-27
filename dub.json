@@ -1,0 +1,10 @@
+{
+	"description": "A minimal D application.",
+	"license": "proprietary",
+	"authors": [
+		"Hridhay Suresh"
+	],
+	"copyright": "y",
+	"name": "yices2",
+	"libs": ["yices"]
+}
