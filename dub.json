@@ -4,7 +4,6 @@
 	"authors": [
 		"Hridhay Suresh"
 	],
-	"copyright": "y",
 	"name": "yices2",
 	"libs": ["yices"]
 }
